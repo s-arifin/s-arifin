@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://s-arifin.com">
-    <img src="assets/banner.svg" alt="Shamsul Arifin. Data, maths and local AI." width="100%" />
+    <img src="assets/header.svg" alt="Shamsul Arifin. Data, maths and local AI." width="100%" />
   </a>
 </p>
 
